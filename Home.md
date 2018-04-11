@@ -52,6 +52,12 @@ Usage: `tan(x)`
 
 Returns the tangent of x.
 
+### rand
+
+Usage: `rand([min = 0], [max = 1])`
+
+Generates a random number between min and max. If max is not present, the number will be between 0 and min.
+
 ### PI
 
 Usage: `PI`
