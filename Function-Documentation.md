@@ -1,5 +1,7 @@
 # Function Documentation
 
+The following are functions that can be used in game carts. Note that these functions are implemented in sOS, so if you are using another custom OS, it may have different functions.
+
 ## GPU
 
 ### rect
