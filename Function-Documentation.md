@@ -22,6 +22,12 @@ Usage: `ellipse(x, y, xradius, yradius, [color = 2], [fill = true])`
 
 Draws an ellipse. The xradius and yradius can be different.
 
+### text
+
+Usage: `text(str, x, y, [color = 2], [sx = 1], [sy = 1])`
+
+Draws text.
+
 ## I/O
 
 ### btn
@@ -87,3 +93,9 @@ For each key `k` and value `v` in the array, calls `callback(v, k, array)`.
 Usage: `size()`
 
 Returns the width and height of the screen.
+
+### time
+
+Usage: `time()`
+
+Lua's [os.time function](https://www.lua.org/pil/22.1.html).
