@@ -25,4 +25,6 @@ return OS
 ```
 This would show the text `Hello, world!` at the coordinates `5, 5`.
 
+As you will notice, OS's are not written with the same APIs as game carts, they are written using Module APIs. You can see further information about this [here](https://github.com/UniverseSquared/uni-16/wiki/Modules).
+
 To boot your custom OS, while the BIOS screen is visible, press F2 and then the number next to your OS's name. To make the BIOS load your OS by default, edit the file `bios/default` with the id of your OS. Note: in `bios/default`, make sure that *only* your OS id is in the file. Make sure your editor doesn't place a newline at the end of the file, or else it will not work.
